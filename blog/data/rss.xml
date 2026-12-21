@@ -6,8 +6,8 @@
     <link>https://codemonkeyprojectiles.com/blog/</link>
     <description>Timothy Klenke&apos;s Blog</description>
     <language>en-us</language>
-    <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
-    <lastBuildDate>Sat, 10 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <managingEditor>timothy@klenkeverse.com (Timothy Klenke)</managingEditor>
@@ -510,6 +510,15 @@
       <pubDate>Sat, 10 Oct 2026 00:00:00 GMT</pubDate>
       <category>Ethics</category>
       <guid>https://codemonkeyprojectiles.com/blog/2026/InfoSec201</guid>
+      <author>timothy@klenkeverse.com (Timothy Klenke)</author>
+    </item>
+    <item>
+      <title>Processes</title>
+      <link>https://codemonkeyprojectiles.com/blog/2026/Processes/</link>
+      <description>Enforcing Jidoka process while respecting the Agile Manifesto</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agile</category>
+      <guid>https://codemonkeyprojectiles.com/blog/2026/Processes</guid>
       <author>timothy@klenkeverse.com (Timothy Klenke)</author>
     </item>
   </channel>

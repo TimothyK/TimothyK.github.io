@@ -86,7 +86,7 @@
     <loc>https://codemonkeyprojectiles.com/blog/2017/ReasonsForAutomatedTesting/</loc>
   </url>
   <url>
-    <loc>https://codemonkeyprojectiles.com/blog/2017/DatabaseEnums/</loc>
+    <loc>https://codemonkeyprojectiles.com/blog/2017/DatabaseEnums/</loc> 
   </url>
   <url>
     <loc>https://codemonkeyprojectiles.com/blog/2018/CodeReview/WhyWhen/</loc>
@@ -171,5 +171,8 @@
   </url>
   <url>
     <loc>https://codemonkeyprojectiles.com/blog/2026/InfoSec201/</loc>
+  </url>
+  <url>
+    <loc>https://codemonkeyprojectiles.com/blog/2026/Processes/</loc>
   </url>
 </urlset>
