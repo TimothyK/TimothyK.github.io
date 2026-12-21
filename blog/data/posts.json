@@ -443,5 +443,12 @@
     "date": "2026-10-10",
     "path": "2026/InfoSec201",
     "excerpt": "Respect breeds trust"
+  },
+  {
+    "title": "Processes",
+    "category": "Agile",
+    "date": "2026-12-21",
+    "path": "2026/Processes",
+    "excerpt": "Enforcing Jidoka process while respecting the Agile Manifesto"
   }
 ]
